@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">med_bile_mabrouk_Glycémie</string>
+    <string name="titre_glycemie">Mesure de niveau de glycémie</string>
+    <string name="votre_age">Votre âge : 1</string>
+    <string name="age_label_format">Votre âge : %d</string>
+    <string name="question_jeune">Est-ce que vous jeûnez ?</string>
+    <string name="oui">Oui</string>
+    <string name="non">Non</string>
+    <string name="hint_valeur">valeur mesurée (en mmol/l)</string>
+    <string name="btn_consulter">CONSULTER</string>
+</resources>

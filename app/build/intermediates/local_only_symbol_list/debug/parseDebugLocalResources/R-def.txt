@@ -1,0 +1,37 @@
+R_DEF: Internal format may change without notice
+local
+color black
+color blue_btn
+color red
+color white
+drawable bg_glycemie
+drawable ic_launcher_background
+drawable ic_launcher_foreground
+drawable img_glycemie
+id btnConsulter
+id etValeur
+id main
+id rbtNon
+id rbtOui
+id rgJeune
+id sbAge
+id tvAge
+id tvQuestionJeune
+id tvReponse
+id tvTitre
+layout activity_main
+mipmap ic_launcher
+mipmap ic_launcher_round
+string age_label_format
+string app_name
+string btn_consulter
+string hint_valeur
+string non
+string oui
+string question_jeune
+string titre_glycemie
+string votre_age
+style Base.Theme.Nom_Prenom_Mesure_Glycemie
+style Theme.Nom_Prenom_Mesure_Glycemie
+xml backup_rules
+xml data_extraction_rules

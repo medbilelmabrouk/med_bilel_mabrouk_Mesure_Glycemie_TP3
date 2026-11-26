@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="blue_btn">#3F51B5</color>
+    <color name="red">#FF0000</color>
+    <color name="white">#FFFFFFFF</color>
+    <string name="age_label_format">Votre âge : %d</string>
+    <string name="app_name">med_bile_mabrouk_Glycémie</string>
+    <string name="btn_consulter">CONSULTER</string>
+    <string name="hint_valeur">valeur mesurée (en mmol/l)</string>
+    <string name="non">Non</string>
+    <string name="oui">Oui</string>
+    <string name="question_jeune">Est-ce que vous jeûnez ?</string>
+    <string name="titre_glycemie">Mesure de niveau de glycémie</string>
+    <string name="votre_age">Votre âge : 1</string>
+    <style name="Base.Theme.Nom_Prenom_Mesure_Glycemie" parent="Theme.Material3.DayNight.NoActionBar">
+        
+    </style>
+    <style name="Theme.Nom_Prenom_Mesure_Glycemie" parent="Base.Theme.Nom_Prenom_Mesure_Glycemie"/>
+</resources>
